@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Magos — Gorras New Era</title>
+<meta name="description" content="Gorras New Era a $20.000. Comprando sobre 3 unidades, $18.000 c/u. Envíos a todo Chile.">
+<meta property="og:title" content="For Magos — Gorras New Era">
+<meta property="og:description" content="Todas a $20.000. Comprando sobre 3 unidades, $18.000 c/u. Envíos a todo Chile.">
+<meta property="og:image" content="img/g12.jpg">
+<meta name="theme-color" content="#0E0E10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#0E0E10;color:#F4EFE6;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#25D366;color:#0B2E17}
+.btn-ghost{border:1px solid #5A5650;color:#F4EFE6}
+.btn-light{background:#F4EFE6;color:#0E0E10}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:#0E0E10;border-bottom:1px solid #26262B}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.logo{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:1px;text-decoration:none}
+nav{display:flex;align-items:center;gap:20px;font-size:15px}
+nav .link{color:#C9C3B8;text-decoration:none}
+nav .link:hover{color:#fff}
+header .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media (max-width:640px){nav .link{display:none}}
+
+/* Video banners */
+.banner{position:relative;overflow:hidden;display:flex;align-items:flex-end}
+.banner video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .shade{position:absolute;inset:0}
+.banner .wrap{position:relative;width:100%}
+.hero{min-height:560px}
+.hero .shade{background:linear-gradient(180deg,rgba(14,14,16,.15) 0%,rgba(14,14,16,.55) 55%,#0E0E10 100%)}
+.hero .wrap{padding-bottom:48px}
+.eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#F2A7C3}
+.hero h1{margin:0;font-size:clamp(40px,7vw,84px);line-height:.95}
+.hero p.lead{margin:16px 0 22px;max-width:520px;font-size:16px;line-height:1.5;color:#E4DED3}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.banner-2{height:420px}
+.banner-2 .shade{background:linear-gradient(180deg,#0E0E10 0%,rgba(14,14,16,.1) 25%,rgba(14,14,16,.1) 60%,#0E0E10 100%)}
+.banner-2 .wrap{padding-bottom:36px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.banner-2 .display{margin:0;font-size:clamp(30px,5vw,52px)}
+.banner-2 .btn{min-height:44px;padding:0 20px;font-size:14px}
+
+/* Prices */
+#precios{padding-top:16px;padding-bottom:48px}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.price{background:#18181C;border:1px solid #26262B;border-radius:14px;padding:18px 20px}
+.price.hot{background:#F2A7C3;color:#1A0F14;border-color:#F2A7C3}
+.price .label{margin:0;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#A9A398}
+.price.hot .label{color:#1A0F14}
+.price .big{margin:8px 0 4px;font-size:34px}
+.price .big small{font-family:Inter,sans-serif;font-size:14px;font-weight:600;text-transform:none}
+.price .note{margin:0;font-size:14px;color:#C9C3B8}
+.price.hot .note{color:#1A0F14}
+
+/* Models */
+#modelos{max-width:980px;margin:0 auto;padding:48px 16px 64px}
+.models-head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between;margin-bottom:18px;padding:0 4px}
+.models-head h2{margin:0;font-size:32px}
+.models-head p{margin:0;font-size:13px;color:#A9A398}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:#151518;border:1px solid #222226;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .photo{position:relative;display:block;padding:0;border:0;background:#1E1E22;cursor:pointer;overflow:hidden;aspect-ratio:1/1;width:100%}
+.card .photo img{width:100%;height:100%;object-fit:cover;object-position:center 72%;transition:transform .35s ease,opacity .2s}
+.card:hover .photo img{transform:scale(1.04)}
+.dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:4px}
+.dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.45)}
+.dots i.on{background:#fff}
+.card .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;flex-grow:1}
+.card .fit{margin:0;font-size:10px;font-weight:600;letter-spacing:1.5px;color:#F2A7C3;text-transform:uppercase}
+.card h3{margin:0;font-size:14px;font-weight:600;line-height:1.3}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
+.card .cost{font-size:15px;font-weight:700}
+.card .btn{min-height:40px;min-width:64px;padding:0 12px;font-size:13px}
+
+/* How to buy */
+#comprar{background:#F4EFE6;color:#141416}
+#comprar .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+#comprar .text{flex:999 1 480px;min-width:0}
+#comprar h2{margin:0 0 20px;font-size:32px}
+#comprar ol{margin:0 0 24px;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+#comprar li{display:flex;gap:14px;align-items:flex-start}
+#comprar li span{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:#141416;color:#F4EFE6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+#comprar li p{margin:4px 0 0;font-size:15px;line-height:1.45}
+.qr{flex:1 1 240px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.qr div{background:#fff;border-radius:18px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.qr img{width:170px;height:170px}
+.qr p{margin:0;font-size:14px;color:#4A463F;text-align:center}
+
+footer{border-top:1px solid #26262B}
+footer .wrap{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;color:#A9A398}
+footer .logo{font-size:20px;color:#F4EFE6}
+
+/* Floating WhatsApp */
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25D366;color:#0B2E17;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .photo img{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#inicio">FOR MAGOS</a>
+<nav aria-label="Principal">
+<a class="link" href="#modelos">Modelos</a>
+<a class="link" href="#precios">Precios</a>
+<a class="link" href="#comprar">Cómo comprar</a>
+<a class="btn btn-wa" href="https://wa.me/message/JIUFGYSZDL73N1" target="_blank" rel="noopener">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+WhatsApp</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="inicio" class="banner hero">
+<video src="video/banner-1.mp4" poster="img/poster-1.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de gorra White Sox negra con flores bordadas"></video>
+<div class="shade" aria-hidden="true"></div>
+<div class="wrap">
+<p class="eyebrow">New Era · 9FIFTY &amp; 59FIFTY</p>
+<h1 class="display">Gorras New Era<br>con estilo de magos</h1>
+<p class="lead">Precio único $20.000. Llévate más de 3 y cada una te sale $18.000. Envíos a todo Chile.</p>
+<div class="actions">
+<a class="btn btn-wa" href="https://wa.me/message/JIUFGYSZDL73N1" target="_blank" rel="noopener">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+Pedir por WhatsApp</a>
+<a class="btn btn-ghost" href="#modelos">Ver modelos</a>
+</div>
+</div>
+</section>
+
+<section id="precios" class="wrap">
+<div class="prices">
+<div class="price">
+<p class="label">Precio único</p>
+<p class="big display">$20.000</p>
+<p class="note">Cualquier modelo, misma tarifa.</p>
+</div>
+<div class="price hot">
+<p class="label">Comprando sobre 3 unidades</p>
+<p class="big display">$18.000 <small>c/u</small></p>
+<p class="note">Arma tu combo y ahorra $2.000 por gorra.</p>
+</div>
+<div class="price">
+<p class="label">Despacho</p>
+<p class="big display" style="font-size:28px;line-height:1.1">Envíos a todo Chile</p>
+<p class="note">De Arica a Punta Arenas.</p>
+</div>
+</div>
+</section>
+
+<section class="banner banner-2" aria-label="Video Supreme 59FIFTY">
+<video src="video/banner-2.mp4" poster="img/poster-2.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de gorra Supreme negra 59FIFTY"></video>
+<div class="shade" aria-hidden="true"></div>
+<div class="wrap">
+<p class="display">Todas a $20.000</p>
+<a class="btn btn-light" href="#modelos">Ver los 16 modelos</a>
+</div>
+</section>
+
+<section id="modelos">
+<div class="models-head">
+<h2 class="display">Modelos disponibles</h2>
+<p>Toca la foto para ver otro ángulo</p>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="comprar">
+<div class="wrap">
+<div class="text">
+<h2 class="display">Cómo comprar</h2>
+<ol>
+<li><span>1</span><p>Elige tus modelos favoritos.</p></li>
+<li><span>2</span><p>Escríbenos por WhatsApp con el modelo y tu comuna.</p></li>
+<li><span>3</span><p>Coordinamos el pago y te la enviamos a cualquier parte de Chile.</p></li>
+</ol>
+<a class="btn btn-wa" href="https://wa.me/message/JIUFGYSZDL73N1" target="_blank" rel="noopener">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+Escribir a For Magos</a>
+</div>
+<div class="qr">
+<div><img src="img/qr.jpg" alt="Código QR para chatear con For Magos en WhatsApp" width="170" height="170"></div>
+<p>Escanea para abrir el chat de WhatsApp</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span class="logo">FOR MAGOS</span>
+<span>Gorras New Era · Envíos a todo Chile</span>
+</div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/message/JIUFGYSZDL73N1" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script>
+var WA = 'https://wa.me/message/JIUFGYSZDL73N1';
+var caps = [
+  { name: 'Phillies blanca y rosa', fit: '9FIFTY Snapback', pics: ['g01', 'g02'] },
+  { name: 'Angels rosada', fit: '9FIFTY Snapback', pics: ['g03', 'g04'] },
+  { name: 'Dodgers crema y burdeo', fit: '9FIFTY Snapback', pics: ['g05', 'g06'] },
+  { name: 'Yankees verde corazón', fit: '9FIFTY Snapback', pics: ['g07', 'g09'] },
+  { name: 'Yankees verde y rojo', fit: '9FIFTY Snapback', pics: ['g10', 'g08'] },
+  { name: 'Dodgers negra menta', fit: '9FIFTY Snapback', pics: ['g12', 'g11'] },
+  { name: 'White Sox negra y dorada', fit: '9FIFTY Snapback', pics: ['g13'] },
+  { name: 'Dodgers 60 aniversario', fit: '59FIFTY Cerrada', pics: ['g14', 'g15'] },
+  { name: 'Athletics rosada', fit: '9FIFTY Snapback', pics: ['g16', 'g17'] },
+  { name: 'Supreme negra', fit: '59FIFTY Cerrada', pics: ['g18', 'g19', 'n06'] },
+  { name: 'Yankees crema y celeste', fit: '59FIFTY Cerrada', pics: ['n01', 'n02'] },
+  { name: 'Dodgers verde y rojo', fit: '59FIFTY Cerrada', pics: ['n03', 'n04'] },
+  { name: 'White Sox negra flores', fit: 'New Era', pics: ['n05'] },
+  { name: 'Padres café y amarilla', fit: '9FIFTY Snapback', pics: ['n07'] },
+  { name: 'Giants total black', fit: '9FIFTY Snapback', pics: ['n08'] },
+  { name: 'Dodgers azul clásica', fit: '59FIFTY Cerrada', pics: ['n09'] }
+];
+var grid = document.getElementById('grid');
+caps.forEach(function (c) {
+  var art = document.createElement('article');
+  art.className = 'card';
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'photo';
+  btn.setAttribute('aria-label', c.pics.length > 1 ? 'Ver otra foto de ' + c.name : c.name);
+  var img = document.createElement('img');
+  img.src = 'img/' + c.pics[0] + '.jpg';
+  img.alt = c.name;
+  img.loading = 'lazy';
+  img.width = 700; img.height = 700;
+  btn.appendChild(img);
+  var dots = null;
+  if (c.pics.length > 1) {
+    dots = document.createElement('span');
+    dots.className = 'dots';
+    dots.setAttribute('aria-hidden', 'true');
+    c.pics.forEach(function (_, i) { var d = document.createElement('i'); if (i === 0) d.className = 'on'; dots.appendChild(d); });
+    btn.appendChild(dots);
+    var idx = 0;
+    btn.addEventListener('click', function () {
+      idx = (idx + 1) % c.pics.length;
+      img.src = 'img/' + c.pics[idx] + '.jpg';
+      Array.prototype.forEach.call(dots.children, function (d, i) { d.className = i === idx ? 'on' : ''; });
+    });
+  } else {
+    btn.style.cursor = 'default';
+  }
+  var info = document.createElement('div');
+  info.className = 'info';
+  info.innerHTML = '<p class="fit"></p><h3></h3><div class="row"><span class="cost">$20.000</span><a class="btn btn-wa" target="_blank" rel="noopener">Pedir</a></div>';
+  info.querySelector('.fit').textContent = c.fit;
+  info.querySelector('h3').textContent = c.name;
+  var a = info.querySelector('a');
+  a.href = WA;
+  a.setAttribute('aria-label', 'Pedir ' + c.name + ' por WhatsApp');
+  art.appendChild(btn);
+  art.appendChild(info);
+  grid.appendChild(art);
+});
+// Preload alternate photos after the page loads
+window.addEventListener('load', function () {
+  caps.forEach(function (c) { c.pics.slice(1).forEach(function (p) { var i = new Image(); i.src = 'img/' + p + '.jpg'; }); });
+});
+</script>
+</body>
+</html>
